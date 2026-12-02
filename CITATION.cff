@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+type: software
+title: "Evaluating Physics-Informed Graph Neural Networks for Robust Power Flow Prediction"
+abstract: >-
+  Code to benchmark physics-informed graph neural networks for voltage
+  prediction in power grids, comparing GNN architectures with different
+  physics-informed extensions on the ENGAGE dataset.
+authors:
+  - family-names: Okoyomon
+    given-names: Ehimare
+  - family-names: Yaniv
+    given-names: Arbel
+  - family-names: Goebel
+    given-names: Christoph
+license: Apache-2.0
+keywords:
+  - graph neural networks
+  - physics-informed machine learning
+  - power flow
+  - power systems
+  - generalization
+preferred-citation:
+  type: article
+  title: "Evaluating Physics-Informed Graph Neural Networks for Robust Power Flow Prediction"
+  authors:
+    - family-names: Okoyomon
+      given-names: Ehimare
+    - family-names: Yaniv
+      given-names: Arbel
+    - family-names: Goebel
+      given-names: Christoph
+  journal: "arXiv preprint arXiv:2509.25158"
+  year: 2025
+  doi: 10.48550/arXiv.2509.25158
+  url: "https://arxiv.org/abs/2509.25158"
+  identifiers:
+    - type: other
+      value: "arXiv:2509.25158"
+      description: arXiv identifier
